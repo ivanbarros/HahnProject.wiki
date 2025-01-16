@@ -295,5 +295,3 @@ public IActionResult InsertRecipeIfNotExists([FromBody] InsertRecipeRequest requ
   > Confirm WorkerService is running and references the same Hangfire DB as your WebAPI.
 
 ---
-
-**End of Wiki**
