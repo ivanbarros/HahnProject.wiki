@@ -12,18 +12,18 @@
 3. Data Flow 
 4. Projects in the Repository 
    1. Hahn.Domain  
-   2. [[Hahn.Application](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#hahn-application)](#hahn-application)  
-   3. [[Hahn.Infrastructure](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#hahn-infrastructure)](#hahn-infrastructure)  
-   4. [[Hahn.Jobs](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#hahn-jobs)](#hahn-jobs)  
-   5. [[Hahn.WebAPI](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#hahn-webapi)](#hahn-webapi)  
-   6. [[Hahn.WorkerService](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#hahn-workerservice)](#hahn-workerservice)  
-   7. [[Hahn.Tests](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#hahn-tests)](#hahn-tests)  
-   8. [[Hahn.Frontend (Vue.js)](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#hahn-frontend)](#hahn-frontend)  
-5. [[How to Build & Run](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#how-to-build--run)](#how-to-build--run)  
-6. [[Using the WorkerService / Hangfire](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#using-the-workerservice--hangfire)](#using-the-workerservice--hangfire)  
-7. [[Sample Endpoints](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#sample-endpoints)](#sample-endpoints)  
-8. [[Extending or Customizing](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#extending-or-customizing)](#extending-or-customizing)  
-9. [[Troubleshooting](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#troubleshooting)](#troubleshooting)
+   2. Hahn.Application
+   3. Hahn.Infrastructure 
+   4. Hahn.Jobs
+   5. Hahn.WebAPI 
+   6. Hahn.WorkerService  
+   7. Hahn.Tests  
+   8. Hahn.Frontend (Vue.js)  
+5. How to Build & Run  
+6. Using the WorkerService / Hangfire
+7. Sample Endpoints
+8. Extending or Customizing
+9. Troubleshooting
 
 ---
 
