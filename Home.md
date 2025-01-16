@@ -114,8 +114,8 @@ This wiki provides an overview of how the solution is structured, how to build a
 - **References**: No external references except for base .NET.  
 - **Key Folders**:
   - `Entities`  
-  - `ValueObjects` (optional)  
-  - `Events` (if you use domain events)
+  - `ValueObjects`
+  - `Events`
 
 ### 2. Hahn.Application
 - **Location**: `src/Hahn.Application/`  
