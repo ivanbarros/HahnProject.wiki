@@ -3,8 +3,8 @@
 # Hahn Project Wiki
 
 ## Table of Contents
-1. [[Overview](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#overview)](#overview)  
-2. [[Solution Architecture](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#solution-architecture)](#solution-architecture)  
+1. [[Overview]] 
+2. [[Solution Architecture]](#solution-architecture)  
    1. [[Domain Layer](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#domain-layer)](#domain-layer)  
    2. [[Application Layer](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#application-layer)](#application-layer)  
    3. [[Infrastructure Layer](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#infrastructure-layer)](#infrastructure-layer)  
@@ -235,7 +235,7 @@ In the **WebAPI**, you might have:
 
 ```csharp
 [HttpPost("insert-if-not-exists")]
-public IActionResult InsertRecipe([FromBody] InsertRecipeRequest request)
+public IActionResult InsertRecipeIfNotExists([FromBody] InsertRecipeRequest request)
 {
     BackgroundJob.Enqueue<RecipeInsertIfNotExistsJob>(
         job => job.RunAsync(
@@ -295,3 +295,5 @@ public IActionResult InsertRecipe([FromBody] InsertRecipeRequest request)
   > Confirm WorkerService is running and references the same Hangfire DB as your WebAPI.
 
 ---
+
+**End of Wiki**
