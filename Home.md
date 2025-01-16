@@ -4,14 +4,14 @@
 
 ## Table of Contents
 1. Overview
-2. [[Solution Architecture]](#solution-architecture)  
-   1. [[Domain Layer](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#domain-layer)](#domain-layer)  
-   2. [[Application Layer](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#application-layer)](#application-layer)  
-   3. [[Infrastructure Layer](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#infrastructure-layer)](#infrastructure-layer)  
-   4. [[Hosts](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#hosts)](#hosts)  
-3. [[Data Flow](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#data-flow)](#data-flow)  
-4. [[Projects in the Repository](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#projects-in-the-repository)](#projects-in-the-repository)  
-   1. [[Hahn.Domain](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#hahn-domain)](#hahn-domain)  
+2. Solution Architecture]  
+   1. Domain Layer
+   2. Application Layer
+   3. Infrastructure Layer  
+   4. Hosts
+3. Data Flow 
+4. Projects in the Repository 
+   1. Hahn.Domain  
    2. [[Hahn.Application](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#hahn-application)](#hahn-application)  
    3. [[Hahn.Infrastructure](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#hahn-infrastructure)](#hahn-infrastructure)  
    4. [[Hahn.Jobs](https://chatgpt.com/c/6787bfbb-a7a0-8008-a786-47fa7338a7c9#hahn-jobs)](#hahn-jobs)  
